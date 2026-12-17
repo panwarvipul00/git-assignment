@@ -1,2 +1,3 @@
 Name: Vipul Panwar
 City: Delhi
+Skills: Python, Next.js
